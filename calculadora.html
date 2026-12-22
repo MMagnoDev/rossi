@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora Tributária | Rossi Contabilidade — Karoline Gonçalves Rossi</title>
+  <meta name="description" content="Compare CLT, MEI, Simples Nacional e Lucro Presumido em segundos com base no faturamento mensal.">
+  <script>
+    document.documentElement.classList.add('js');
+    if (sessionStorage.getItem('wb_page_transition') === '1') {
+      document.documentElement.classList.add('is-page-entering');
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&family=TASA+Orbiter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-curtain" id="page-curtain" aria-hidden="true">
+    <img class="page-curtain-logo" src="assets/logo.webp" alt="">
+  </div>
+
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header is-solid" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="index.html" aria-label="Rossi Contabilidade, Início">
+        <img class="brand-logo" src="assets/logo.webp" alt="Rossi Contabilidade">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li class="nav-dropdown-wrap">
+            <button type="button" class="nav-dropdown-trigger" id="dept-dropdown-btn" aria-expanded="false" aria-controls="mega-menu">
+              <span>Departamentos</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="abordagem.html">Abordagem</a></li>
+          <li><a href="calculadora.html" aria-current="page">Calculadora</a></li>
+          <li><a href="informativos.html">Informativos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="contato.html">
+          <span>Contato</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+
+    <div class="mega-menu" id="mega-menu" aria-hidden="true">
+      <div class="container">
+        <div class="mega-menu-grid">
+          <ul class="mega-menu-list">
+            <li><a href="departamento-contabil-fiscal.html"><span>Contábil &amp; Fiscal</span><span>→</span></a></li>
+            <li><a href="departamento-tributario-legal.html"><span>Tributário &amp; Legal</span><span>→</span></a></li>
+            <li><a href="departamento-pessoal-gerencial.html"><span>Pessoal &amp; Gerencial</span><span>→</span></a></li>
+          </ul>
+          <a class="mega-menu-feature" href="departamentos.html">
+            <div class="mega-menu-thumb">
+              <img src="assets/fechamento-tecnico.webp" alt="Visão geral dos departamentos da Rossi Contabilidade" width="1152" height="864">
+            </div>
+            <span class="mega-menu-feature-title">Visão Geral</span>
+            <span class="mega-menu-feature-sub">Conheça os seis departamentos integrados da assessoria</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="departamentos.html">Departamentos</a></li>
+          <li>
+            <ul class="mobile-nav-sub">
+              <li><a href="departamento-contabil-fiscal.html">Contábil &amp; Fiscal</a></li>
+              <li><a href="departamento-tributario-legal.html">Tributário &amp; Legal</a></li>
+              <li><a href="departamento-pessoal-gerencial.html">Pessoal &amp; Gerencial</a></li>
+            </ul>
+          </li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="abordagem.html">Abordagem</a></li>
+          <li><a href="calculadora.html">Calculadora</a></li>
+          <li><a href="informativos.html">Informativos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="side-label">Simulação Tributária</span>
+          <div>
+            <h1 class="page-hero-title">Calculadora Tributária</h1>
+            <p class="page-hero-lead">Compare CLT, MEI, Simples Nacional e Lucro Presumido em segundos com base no faturamento mensal e no tipo de atividade da sua empresa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-calc" id="calculadora">
+      <div class="container">
+        <h2 class="sr-only">Simulação por regime tributário</h2>
+        <div class="calc-shell reveal" style="--i: 0">
+          <div class="calc-inputs">
+            <div class="field">
+              <label for="calc-revenue">Faturamento ou remuneração mensal (R$)</label>
+              <input type="number" id="calc-revenue" min="0" max="500000" step="500" value="15000" inputmode="numeric">
+              <input type="range" id="calc-range" min="1500" max="100000" step="500" value="15000" aria-label="Ajustar faturamento mensal">
+            </div>
+
+            <div class="field">
+              <label for="calc-activity">Tipo de atividade</label>
+              <select id="calc-activity">
+                <option value="servicos-iii">Serviços (Anexo III, Fator R ≥ 28%)</option>
+                <option value="servicos-v">Serviços (Anexo V, Fator R &lt; 28%)</option>
+                <option value="comercio">Comércio (Anexo I)</option>
+              </select>
+            </div>
+
+            <div class="calc-summary" id="calc-summary" aria-live="polite">
+              <span class="calc-summary-label">Regime mais econômico na simulação</span>
+              <strong class="calc-summary-regime" id="calc-best-regime">Simples Nacional</strong>
+              <p class="calc-summary-note" id="calc-best-note">Estimativa orientativa sujeita à análise de pró-labore, Fator R e alíquota municipal de ISS.</p>
+              <a class="btn-dark" href="contato.html" id="calc-cta">
+                <span>Analisar meu caso</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="calc-results" id="calc-results">
+            <article class="calc-card" data-regime="clt">
+              <div class="calc-card-head">
+                <h3>CLT</h3>
+                <span class="calc-badge" id="badge-clt">Pessoa Física</span>
+              </div>
+              <dl class="calc-metrics">
+                <div><dt>Descontos (INSS + IRRF)</dt><dd id="tax-clt">R$ 0</dd></div>
+                <div><dt>Alíquota efetiva</dt><dd id="rate-clt">0%</dd></div>
+                <div class="calc-net"><dt>Líquido estimado</dt><dd id="net-clt">R$ 0</dd></div>
+              </dl>
+            </article>
+
+            <article class="calc-card" data-regime="mei">
+              <div class="calc-card-head">
+                <h3>MEI</h3>
+                <span class="calc-badge" id="badge-mei">Até R$ 6.750/mês</span>
+              </div>
+              <dl class="calc-metrics">
+                <div><dt>DAS mensal fixo</dt><dd id="tax-mei">R$ 0</dd></div>
+                <div><dt>Alíquota efetiva</dt><dd id="rate-mei">0%</dd></div>
+                <div class="calc-net"><dt>Líquido estimado</dt><dd id="net-mei">R$ 0</dd></div>
+              </dl>
+            </article>
+
+            <article class="calc-card" data-regime="simples">
+              <div class="calc-card-head">
+                <h3>Simples Nacional</h3>
+                <span class="calc-badge" id="badge-simples">Anexo III</span>
+              </div>
+              <dl class="calc-metrics">
+                <div><dt>DAS + INSS pró-labore</dt><dd id="tax-simples">R$ 0</dd></div>
+                <div><dt>Alíquota efetiva</dt><dd id="rate-simples">0%</dd></div>
+                <div class="calc-net"><dt>Líquido estimado</dt><dd id="net-simples">R$ 0</dd></div>
+              </dl>
+            </article>
+
+            <article class="calc-card" data-regime="presumido">
+              <div class="calc-card-head">
+                <h3>Lucro Presumido</h3>
+                <span class="calc-badge" id="badge-presumido">Federais + ISS</span>
+              </div>
+              <dl class="calc-metrics">
+                <div><dt>Tributos + INSS</dt><dd id="tax-presumido">R$ 0</dd></div>
+                <div><dt>Alíquota efetiva</dt><dd id="rate-presumido">0%</dd></div>
+                <div class="calc-net"><dt>Líquido estimado</dt><dd id="net-presumido">R$ 0</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-row reveal">
+        <h2 class="footer-cta-head">Estruture sua contabilidade com segurança</h2>
+        <a class="btn-hero" href="contato.html">
+          <span>Solicitar diagnóstico</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <span class="footer-col-title">Menu</span>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="departamentos.html">Departamentos</a></li>
+            <li><a href="abordagem.html">Abordagem</a></li>
+            <li><a href="calculadora.html">Calculadora</a></li>
+            <li><a href="informativos.html">Informativos</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer-col-title">Atendimento</span>
+          <ul class="footer-links">
+            <li><a href="contato.html">Solicitar diagnóstico</a></li>
+            <li><span>Registro 1SP335897</span></li>
+            <li><span>Ciências Contábeis</span></li>
+            <li><span>Direito Tributário</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <img class="brand-logo" src="assets/logo.webp" alt="Rossi Contabilidade">
+        </div>
+        <span class="footer-legal">Karoline Gonçalves Rossi, CRC 1SP335897</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

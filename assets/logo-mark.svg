@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Monograma Rossi Contabilidade">
+  <!-- Outer circular arc (right side) -->
+  <path d="M60 14 A46 46 0 1 1 20.5 83.5" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Left i-stem arc + dot -->
+  <circle cx="15" cy="52" r="4.5" fill="currentColor"/>
+  <path d="M16 64 A45 45 0 0 0 74 103" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Inner geometric R -->
+  <path d="M35 90 V31 H61 C76 31 85 40 85 53 C85 64 78 72 67 74 L84 99" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

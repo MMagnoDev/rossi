@@ -1,0 +1,94 @@
+/* Hallmark · custom · Westbridge exact architecture · Sentient + TASA Orbiter · palette: #5A4A3D #8A7969 #CEC4B8 #F7F2EE in details */
+
+:root {
+  color-scheme: light;
+
+  /* Exact Westbridge Surface Cadence */
+  --color-paper: oklch(99.6% 0.005 60);
+  --color-paper-off: rgb(250, 250, 249);
+  --color-paper-stone: rgb(229, 229, 227);
+  --color-paper-card: rgb(242, 242, 240);
+
+  /* Ink & Whisper-Light Hairlines */
+  --color-ink: rgb(14, 13, 12);
+  --color-ink-2: rgb(84, 80, 76);
+  --color-muted: rgb(118, 104, 92);
+  --color-rule: rgb(232, 230, 226);
+
+  --color-dark-band: rgb(12, 11, 10);
+  --color-dark-band-2: rgb(22, 20, 18);
+  --color-dark-ink: rgb(247, 246, 244);
+  --color-dark-muted: rgb(172, 168, 162);
+  --color-dark-rule: rgb(36, 34, 32);
+
+  /* Brand Palette (#5A4A3D, #8A7969, #CEC4B8, #F7F2EE) in details */
+  --color-brand: #5A4A3D;
+  --color-brand-soft: #6C5B4D;
+  --color-brand-sand: #CEC4B8;
+  --color-brand-tint: #F7F2EE;
+
+  --color-accent: rgb(8, 8, 8);
+  --color-accent-ink: rgb(247, 247, 247);
+  --color-focus: #5A4A3D;
+  --color-danger: oklch(48% 0.14 25);
+
+  --hero-scrim: linear-gradient(90deg,
+      oklch(10% 0.01 58 / 0.86) 0%,
+      oklch(12% 0.01 58 / 0.58) 52%,
+      oklch(12% 0.01 58 / 0.24) 100%);
+  --approach-overlay-bg: linear-gradient(to top, oklch(8% 0.01 58 / 0.88), transparent);
+  --header-hero-bg: transparent;
+  --header-scroll-bg: rgb(8, 8, 8);
+  --shadow-curtain: 0 -24px 60px oklch(8% 0.01 58 / 0.18);
+
+  /* Exact Westbridge Typography */
+  --font-display: 'Sentient', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'TASA Orbiter', 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Exact Westbridge Type Scale */
+  --text-display: clamp(2.85rem, 5.28vw, 4.75rem);
+  /* 76px at 1440 */
+  --text-section: clamp(2.125rem, 3.75vw, 3.375rem);
+  /* 54px at 1440 */
+  --text-title: clamp(1.25rem, 1.5vw, 1.5rem);
+  --text-lead: 1.0625rem;
+  /* 17px */
+  --text-md: 1rem;
+  --text-sm: 0.875rem;
+  /* 14px */
+
+  /* Exact Westbridge Spacing Scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 68px;
+  --space-3xl: 100px;
+
+  --section-gap-s: clamp(80px, 8.5vw, 120px);
+  --section-gap: clamp(104px, 11vw, 156px);
+
+  /* Layout (full-width edge-to-edge) */
+  --container: 100%;
+  --gutter: clamp(16px, 2.4vw, 32px);
+  --gap-columns: clamp(24px, 2.5vw, 40px);
+  --nav-height: 76px;
+
+  /* Soft Architectural Radii */
+  --radius-btn: 4px;
+  --radius-sharp: 4px;
+  --radius-media: 6px;
+
+  /* Premium Slow Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 420ms;
+  --dur-slow: 850ms;
+
+  /* Z-Index */
+  --z-base: 1;
+  --z-sticky-nav: 300;
+  --z-tooltip: 600;
+}

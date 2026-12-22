@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abordagem &amp; Casos | Rossi Contabilidade — Karoline Gonçalves Rossi</title>
+  <meta name="description" content="Método de trabalho da Rossi Contabilidade: conferência técnica interna, acompanhamento recorrente da legislação e cenários de atuação.">
+  <script>
+    document.documentElement.classList.add('js');
+    if (sessionStorage.getItem('wb_page_transition') === '1') {
+      document.documentElement.classList.add('is-page-entering');
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&family=TASA+Orbiter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-curtain" id="page-curtain" aria-hidden="true">
+    <img class="page-curtain-logo" src="assets/logo.webp" alt="">
+  </div>
+
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header is-solid" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="index.html" aria-label="Rossi Contabilidade, Início">
+        <img class="brand-logo" src="assets/logo.webp" alt="Rossi Contabilidade">
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li class="nav-dropdown-wrap">
+            <button type="button" class="nav-dropdown-trigger" id="dept-dropdown-btn" aria-expanded="false" aria-controls="mega-menu">
+              <span>Departamentos</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="abordagem.html" aria-current="page">Abordagem</a></li>
+          <li><a href="calculadora.html">Calculadora</a></li>
+          <li><a href="informativos.html">Informativos</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="contato.html">
+          <span>Contato</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+
+    <div class="mega-menu" id="mega-menu" aria-hidden="true">
+      <div class="container">
+        <div class="mega-menu-grid">
+          <ul class="mega-menu-list">
+            <li><a href="departamento-contabil-fiscal.html"><span>Contábil &amp; Fiscal</span><span>→</span></a></li>
+            <li><a href="departamento-tributario-legal.html"><span>Tributário &amp; Legal</span><span>→</span></a></li>
+            <li><a href="departamento-pessoal-gerencial.html"><span>Pessoal &amp; Gerencial</span><span>→</span></a></li>
+          </ul>
+          <a class="mega-menu-feature" href="departamentos.html">
+            <div class="mega-menu-thumb">
+              <img src="assets/fechamento-tecnico.webp" alt="Visão geral dos departamentos da Rossi Contabilidade" width="1152" height="864">
+            </div>
+            <span class="mega-menu-feature-title">Visão Geral</span>
+            <span class="mega-menu-feature-sub">Conheça os seis departamentos integrados da assessoria</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="departamentos.html">Departamentos</a></li>
+          <li>
+            <ul class="mobile-nav-sub">
+              <li><a href="departamento-contabil-fiscal.html">Contábil &amp; Fiscal</a></li>
+              <li><a href="departamento-tributario-legal.html">Tributário &amp; Legal</a></li>
+              <li><a href="departamento-pessoal-gerencial.html">Pessoal &amp; Gerencial</a></li>
+            </ul>
+          </li>
+          <li><a href="quem-somos.html">Quem Somos</a></li>
+          <li><a href="abordagem.html">Abordagem</a></li>
+          <li><a href="calculadora.html">Calculadora</a></li>
+          <li><a href="informativos.html">Informativos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-top">
+          <span class="side-label">Método &amp; Resultados</span>
+          <div>
+            <h1 class="page-hero-title">Gerando Clareza Para Empresas em Crescimento</h1>
+            <p class="page-hero-lead">Atuamos lado a lado com sócios e gestores para transformar rotinas fiscais complexas em previsibilidade tributária e segurança decisória.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-approach">
+      <div class="container">
+        <div class="approach-header">
+          <div class="reveal">
+            <h2 class="dark-head">Rigor em Cada Etapa</h2>
+          </div>
+          <div class="approach-header-right reveal" style="--i: 1">
+            <p class="dark-copy">Atuamos lado a lado com a gestão para garantir conformidade fiscal, previsibilidade tributária e relatórios claros.</p>
+            <a class="btn-hero" href="contato.html">
+              <span>Agendar conversa</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="approach-body" id="approach-body">
+          <div class="approach-tabs-wrap reveal">
+            <div class="approach-tabs" role="tablist" aria-label="Pilares da assessoria">
+              <button type="button" class="approach-tab is-active" role="tab" aria-selected="true" data-panel="panel-conferencia">
+                <span class="tab-progress" aria-hidden="true"></span>
+                <span class="tab-title">Conferência Técnica Interna</span>
+                <span class="tab-desc">Escrituração e conciliações revisadas antes de cada fechamento mensal para evitar divergências entre contábil e fiscal.</span>
+              </button>
+              <button type="button" class="approach-tab" role="tab" aria-selected="false" data-panel="panel-legislacao">
+                <span class="tab-progress" aria-hidden="true"></span>
+                <span class="tab-title">Acompanhamento Recorrente</span>
+                <span class="tab-desc">Monitoramento contínuo da legislação tributária e trabalhista para orientar ajustes preventivos e créditos fiscais.</span>
+              </button>
+              <button type="button" class="approach-tab" role="tab" aria-selected="false" data-panel="panel-decisao">
+                <span class="tab-progress" aria-hidden="true"></span>
+                <span class="tab-title">Informação para Decisão</span>
+                <span class="tab-desc">Relatórios gerenciais organizados para transformar obrigações apuradas em leitura estratégica do negócio.</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="approach-visual reveal" style="--i: 1">
+            <div class="approach-media">
+              <div class="approach-media-inner" data-parallax="-0.08">
+                <img id="approach-image" src="assets/abordagem-conferencia.webp" alt="Mesa de trabalho contábil com documentos impressos, caneta e óculos de leitura em luz natural" width="1152" height="864">
+              </div>
+              <div class="approach-overlay">
+                <span class="approach-stat" id="approach-stat">1SP335897</span>
+                <span class="approach-stat-sub" id="approach-stat-sub">Registro ativo no Conselho Regional de Contabilidade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-cases">
+      <div class="container">
+        <h2 class="two-tone-head reveal">
+          <span>Cenários de</span>
+          <span class="tone-muted">Atuação Prática</span>
+        </h2>
+
+        <div class="cases-grid">
+          <article class="case-card reveal" style="--i: 0">
+            <div>
+              <div class="case-meta">
+                <span class="case-tag">Tributário</span>
+                <span>Serviços &amp; Tecnologia</span>
+              </div>
+              <h3>Reenquadramento e Fator R</h3>
+              <p>Migração do Anexo V para o Anexo III com ajuste estratégico de pró-labore.</p>
+            </div>
+            <div class="case-outcome">Redução imediata da alíquota efetiva</div>
+          </article>
+
+          <article class="case-card reveal" style="--i: 1">
+            <div>
+              <div class="case-meta">
+                <span class="case-tag">Contábil &amp; Fiscal</span>
+                <span>Comércio Varejista</span>
+              </div>
+              <h3>Conciliação e Créditos Fiscais</h3>
+              <p>Conferência cruzada mensal entre notas fiscais, estoque e escrituração contábil.</p>
+            </div>
+            <div class="case-outcome">Fechamento consistente e aproveitamento de créditos</div>
+          </article>
+
+          <article class="case-card reveal" style="--i: 2">
+            <div>
+              <div class="case-meta">
+                <span class="case-tag">Legal &amp; Societário</span>
+                <span>Expansão de Sócios</span>
+              </div>
+              <h3>Alteração Contratual</h3>
+              <p>Ingresso de sócios, revisão de CNAEs e regularização cadastral sem parar a operação.</p>
+            </div>
+            <div class="case-outcome">Contrato atualizado e certidões regulares</div>
+          </article>
+
+          <article class="case-card reveal" style="--i: 3">
+            <div>
+              <div class="case-meta">
+                <span class="case-tag">Gerencial</span>
+                <span>Clínicas &amp; Consultorias</span>
+              </div>
+              <h3>Demonstrativos para Decisão</h3>
+              <p>DRE gerencial mensal integrada à contabilidade para leitura clara de margens.</p>
+            </div>
+            <div class="case-outcome">Previsibilidade de caixa e distribuição de lucros</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-row reveal">
+        <h2 class="footer-cta-head">Estruture sua contabilidade com segurança</h2>
+        <a class="btn-hero" href="contato.html">
+          <span>Solicitar diagnóstico</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <span class="footer-col-title">Menu</span>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="departamentos.html">Departamentos</a></li>
+            <li><a href="abordagem.html">Abordagem</a></li>
+            <li><a href="calculadora.html">Calculadora</a></li>
+            <li><a href="informativos.html">Informativos</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="footer-col-title">Atendimento</span>
+          <ul class="footer-links">
+            <li><a href="contato.html">Solicitar diagnóstico</a></li>
+            <li><span>Registro 1SP335897</span></li>
+            <li><span>Ciências Contábeis</span></li>
+            <li><span>Direito Tributário</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <img class="brand-logo" src="assets/logo.webp" alt="Rossi Contabilidade">
+        </div>
+        <span class="footer-legal">Karoline Gonçalves Rossi, CRC 1SP335897</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "c:\\Users\\Magno\\Desktop\\karoline\\index.html"
+        ],
+        "createdAt": "2026-12-22T18:26:44.913Z",
+        "reason": "Exact brand paper color #F7F2EE from client PDF presentation"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "**/index.html"
+        ],
+        "createdAt": "2026-12-22T18:27:06.794Z",
+        "reason": "Exact brand paper color #F7F2EE from client PDF presentation"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "**/index.html"
+        ],
+        "createdAt": "2026-12-22T19:21:51.233Z",
+        "reason": "False positive on transparent fixed header (.site-header) whose white text sits over the dark hero scrim and switches to solid #080808 on scroll"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "departamento-*.html"
+        ],
+        "createdAt": "2026-12-22T20:01:42.777Z",
+        "reason": "section.section-capabilities has 104-156px vertical padding and child .container provides 16-32px horizontal gutter padding"
+      }
+    ]
+  }
+}
